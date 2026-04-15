@@ -1,0 +1,6 @@
+export { default as IconLoadingSpinner } from '@/assets/icons/IconLoadingSpinner.vue'
+export { default as IconChat } from '@/assets/icons/chat.svg'
+export { default as IconAddGroup } from '@/assets/icons/add-group.svg'
+export { default as IconEye } from '@/assets/icons/eye.svg'
+export { default as IconFileDownload } from '@/assets/icons/file-download.svg'
+export { default as IconArrowLeft } from '@/assets/icons/arrow-left.svg'
