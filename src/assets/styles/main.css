@@ -150,9 +150,21 @@
   .bg-gradient-red-1 {
     background: linear-gradient(135deg, #d6212a 0%, #ff000d 100%);
   }
+
+  /* Table Custome styling  */
+  th{
+    font-weight: var(--font-weight-semibold);
+    padding: 8px 18px;
+  }
+  td{
+    padding: 8px 18px;
+  }
 }
 
 @layer utilities {
+  button{
+    cursor: pointer;
+  }
   .shadow-card {
     box-shadow: 0px 2px 4px 0px #0000001f;
   }
