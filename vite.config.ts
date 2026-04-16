@@ -12,6 +12,9 @@ export default defineConfig({
     },
   },
   server: {
-    port: 9000,
+    https: {
+      key: './playgorundapp-privatekey.key',
+      cert: './playgorundapp-certificate.crt',
+    },
   },
 })
